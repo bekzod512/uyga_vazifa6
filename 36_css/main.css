@@ -1,0 +1,48 @@
+header,nav,aside,aside,footer{
+   background-color: blue;
+   text-align: center;
+   padding: 10px;
+   font-size: 20;
+}
+body{
+    margin: 0 auto;
+    width: 80%;
+}
+nav {
+    background: red
+    display: flex;
+    justify-content: space-around;
+    padding: 15px;
+}
+nav a {
+    color: yellowgreen
+    text-decoration: underline;
+}
+.container {
+    display: flex;
+}
+.sections {
+    width: 70%;
+}
+.sections section {
+    height: 180px;
+    background:green
+    border: 2px solid aliceblue
+    font-size: 28px;
+    font-weight: bold;
+    padding: 10px;
+}
+aside {
+    width: 30%;
+    background:yellow
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer {
+    background-color: aqua;
+    padding: 20px;
+    font-size: 25px;
+    font-weight: bold;
+}
